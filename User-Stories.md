@@ -1,4 +1,4 @@
-###Story 1 (Board.java)###
+#Story 1 (Board.java)#
 * As a creator, I want to be able to exchange interactions in a game of Battleship between two users so that they can place ships and attack each other’s ships.
 
 ###Story 2 (Game.java)###
