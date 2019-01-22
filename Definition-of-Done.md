@@ -1,1 +1,1 @@
-DEFINITION OF DONE HERE
+Done means that the user story was implemented correctly and passes all of our tests.
