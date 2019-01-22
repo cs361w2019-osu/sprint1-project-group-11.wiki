@@ -1,6 +1,19 @@
 ### Story 1 (Board.java) ###
 * As a creator, I want to be able to exchange interactions in a game of Battleship between two users so that they can place ships and attack each other’s ships.
 
+#### Conversation: ####
+* The ships should not be placed on top of each other
+* The attacks should not be off the board
+* Both players should be able to place 3 ships
+
+#### Confirmation: ####
+* On a player’s turn, they will be able to mark the spot they would like to shoot
+* If they hit an enemy ship, then it will display a red hitmarker
+* If they don’t hit an enemy ship, then it will display a blue miss marker
+* If they hit the ship and it was the ship’s last life, then they will be notified they sunk the ship
+* If that was the last ship they needed to sink, then they will be notified that they won
+
+
 
 ***
 
