@@ -41,3 +41,14 @@
 
 ### Story 5 (Ship.java) ###
 * As a creator, I want to be able initialize ships and keep track of the squares the ship occupies so that I can later determine whether or not an attack hits a ship.
+
+#### Conversation: ####
+* The correct lengths of the ships should be set
+* Ships should not be placed on top of each other
+
+#### Confirmation: ####
+* Game begins!
+* User places ships on empty squares in bounds
+
+
+
