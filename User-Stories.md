@@ -71,8 +71,8 @@ As a creator, I want to implement the randVertical function in Game.java to retu
 
 #### Confirmation: ####
 * Result is checked whether it’s miss, hit, invalid, surrender, sunk.
- * If hit, check where the ship is
- * At the location, check where hit was
+   * If hit, check where the ship is
+   * At the location, check where hit was
 
 
 
