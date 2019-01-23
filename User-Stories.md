@@ -66,6 +66,15 @@ As a creator, I want to implement the randVertical function in Game.java to retu
 ### Story 5 (Result.java) ###
 * As a creator, I want to be able to determine the result of a move by either player so that I know what happened after the moves.
 
+#### Conversation: ####
+* Result should be miss or hit
+
+#### Confirmation: ####
+* Result is checked whether it’s miss, hit, invalid, surrender, sunk.
+* * If hit, check where the ship is
+* * At the location, check where hit was
+
+
 
 ***
 
