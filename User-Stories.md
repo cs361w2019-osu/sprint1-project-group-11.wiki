@@ -21,6 +21,14 @@
 ### Story 2 (Game.java) ###
 * As a creator, I want to implement the randCol function in Game.java to return a random number which would associate with a column number, so that another function can take in the number to check.
 
+#### Conversation: ####
+* The number returned should not be below 0.
+* The number returned should not be greater than 9.
+
+#### Confirmation: ####
+* When this function is called it should return a number between 0 and 9.
+
+
 
 ***
 
@@ -28,18 +36,41 @@
 ### Story 3 (Game.java) ###
 * As a creator, I want to implement the randRow function in Game.java to return a random char which would associate with a row number, so that another function can take in the char to check.
 
+#### Conversation: ####
+* The character returned should not be lower than A.
+* The character returned should not be greater than J.
+
+#### Confirmation: ####
+* When this function is called it should return a character between A and J.
+
+
 
 ***
 
 
-### Story 4 (Result.java) ###
+### Story 4 (Game.java) ###
+As a creator, I want to implement the randVertical function in Game.java to return a boolean value of false 50% of the time, so that it tells the AI 50% of the time to place their ship vertically.
+
+#### Conversation: ####
+* The boolean value is returned as false 50% of the time.
+* The boolean value is returned as true 50% of the time.
+
+#### Confirmation: ####
+* When the function is called it should return a false boolean value 50% of the time.
+
+
+
+***
+
+
+### Story 5 (Result.java) ###
 * As a creator, I want to be able to determine the result of a move by either player so that I know what happened after the moves.
 
 
 ***
 
 
-### Story 5 (Ship.java) ###
+### Story 6 (Ship.java) ###
 * As a creator, I want to be able initialize ships and keep track of the squares the ship occupies so that I can later determine whether or not an attack hits a ship.
 
 #### Conversation: ####
