@@ -1,4 +1,4 @@
-### Story 1 ###
+### Story 1 (Error Messages) ###
 * STORY HERE
 
 #### Conversation: ####
@@ -11,21 +11,7 @@
 
 ***
 
-### Story 2 ###
-* STORY HERE
-
-#### Conversation: ####
-* CONVERSATION HERE
-
-#### Confirmation: ####
-* CONFIRMATION HERE
-
-
-
-***
-
-
-### Story 3 ###
+### Story 2 (Start Screen) ###
 * STORY HERE
 
 #### Conversation: ####
@@ -39,7 +25,21 @@
 ***
 
 
-### Story 4 ###
+### Story 3 (End of Game Win/Loss Screen) ###
+* STORY HERE
+
+#### Conversation: ####
+* CONVERSATION HERE
+
+#### Confirmation: ####
+* CONFIRMATION HERE
+
+
+
+***
+
+
+### Story 4 (Gameplay Boards/Buttons) ###
 * STORY HERE
 
 #### Conversation: ####
