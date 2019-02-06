@@ -14,5 +14,5 @@
 # Navdeep Kaur
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/new%20doc%202019-02-05%2016.30.22_1.jpg)
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/new%20doc%202019-02-05%2016.30.22_2.jpg)
-https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/new%20doc%202019-02-05%2016.30.22_3.jpg
+![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/new%20doc%202019-02-05%2016.30.22_3.jpg)
 
