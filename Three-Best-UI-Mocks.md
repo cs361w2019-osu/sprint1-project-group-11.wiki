@@ -6,7 +6,7 @@
 
 ------------------------------------------------------------------------------------------------------
 # Number 2:
-https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/truondai_design_2.JPG
+![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/truondai_design_2.JPG)
 
 ### Reason:
 
