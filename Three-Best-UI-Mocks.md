@@ -8,11 +8,11 @@
 # Number 2:
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/truondai_design_2.JPG)
 
-### Reason:
+### Reason: This mock was chosen because it best illustrates how we are going to build the UI for both the user and the enemy screens.
 
 
 ------------------------------------------------------------------------------------------------------
 # Number 3:
 ![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/new%20doc%202019-02-05%2016.30.22_1.jpg)
 
-### Reason:
+### Reason: This mock was chosen because we are going to do two separate grids with the user on top of the enemy's grid.
