@@ -46,13 +46,17 @@
 
 
 ### Story 4 (Gameplay Boards/Buttons) ###
-* As a user I want a well organised game so that I would be able to easily play the game using given buttons and information. 
+* As a user I want a well organised game that has a restart button so that I would be able to easily play the game multiple times in one sitting.
 
 #### Conversation: ####
-* CONVERSATION HERE
+* The player should have the ability to place ships, attack the enemy, and restart the game
 
 #### Confirmation: ####
-* CONFIRMATION HERE
+* The game starts
+* The player places three ships
+* The player takes turns making and taking attacks
+* The player clicks the restart button
+* The boards are reset and the player can place new ships again
 
 
 
