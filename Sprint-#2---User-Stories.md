@@ -32,7 +32,7 @@
 
 
 ### Story 3 (End of Game Win/Loss Screen) ###
-* STORY HERE
+* As a user I want to get notified about the results of the game so that I would be able to know if I win or loose.
 
 #### Conversation: ####
 * CONVERSATION HERE
