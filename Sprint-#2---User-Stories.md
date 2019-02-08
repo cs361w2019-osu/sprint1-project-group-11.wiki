@@ -16,7 +16,9 @@
 ***
 
 ### Story 2 (Start Screen) ###
-* STORY HERE
+* As a user I want to be able to see a start page so that I can get into the game easily. 
+
+
 
 #### Conversation: ####
 * CONVERSATION HERE
