@@ -7,7 +7,7 @@
 
 
 #### Confirmation: ####
-* An error message appears when the user is trying to place a ship on top of other ship
+* An error message appears when the user tries to place a ship on top of other ship
 * An error message appears when the user tries to hit a spot twice
 
 
