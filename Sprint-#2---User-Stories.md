@@ -46,7 +46,7 @@
 
 
 ### Story 4 (Gameplay Boards/Buttons) ###
-* STORY HERE
+* As a user I want a well organised game so that I would be able to easily play the game using given buttons and information. 
 
 #### Conversation: ####
 * CONVERSATION HERE
