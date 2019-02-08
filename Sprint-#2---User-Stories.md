@@ -21,10 +21,12 @@
 
 
 #### Conversation: ####
-* CONVERSATION HERE
+* The player should be able to press the start button to begin the game
 
 #### Confirmation: ####
-* CONFIRMATION HERE
+* The user presses the start button
+* The start screen is now hidden
+* The game boards are now visible
 
 
 
