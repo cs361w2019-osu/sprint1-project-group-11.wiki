@@ -1,11 +1,15 @@
 ### Story 1 (Error Messages) ###
-* STORY HERE
+* As a user, I want to get notified whenever I make any errors during the game, so that I can play the game with right rules and directions. 
 
 #### Conversation: ####
-* CONVERSATION HERE
+* Ships cannot be placed over each other
+* A spot should be hit only once
+
 
 #### Confirmation: ####
-* CONFIRMATION HERE
+* An error message appears when the user is trying to place a ship on top of other ship
+* An error message appears when the user tries to hit a spot twice
+
 
 
 
