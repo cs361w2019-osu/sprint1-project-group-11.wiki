@@ -35,11 +35,11 @@
 * As a user I want to get notified about the results of the game so that I would be able to know if I win or loose.
 
 #### Conversation: ####
-* CONVERSATION HERE
+* The player should have an option to play again or return to the start screen.
 
 #### Confirmation: ####
-* CONFIRMATION HERE
-
+* If the player wins, they should get a message that they won.
+* If the player loses, they should get a message that they lost.
 
 
 ***
