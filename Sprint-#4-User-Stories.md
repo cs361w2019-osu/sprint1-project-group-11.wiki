@@ -1,33 +1,34 @@
 ### Feature 1: Submarine ### 
 
 #### Card:
-* As a user, I want ships to have a special spot on them called the "Captain's Quarters", so that when it's hit twice it automatically sinks the whole ship.
+* As a user, I want a ship called "submarine", so that the game has one more feature/ship.
 
 #### Conversation:
-* The spot must be hit twice to sink the ship
-* The spot may not be seen by the sonar pulse action
+* The submarine has 5 squares making the ship
+* The submarine's captain's quarters is the very rightmost square
+* The submarine can be placed on surface level or on a level below the surface
 
 #### Confirmation:
-* The enemy hits your ship in the Captain's Quarters once
-* The enemy hits your ship in the Captain's Quarters for the second time
-* Your ship is now sunk
+* The user places down a submarine
+* The submarine is in the below surface level
+* The submarine can't be hit by normal bombs
 
 
 ------------------------------------------------------------
 ### Feature 2: Space Laser ### 
 
 #### Card: 
-* As a user, I want the ability to reveal the enemy ships in a specified area after destroying one of their ships, so that I can effectively sink the enemy vessels.
+* As a user, I want the weapon space laser to be able to hit submarines, so that I can effectively hit the enemy submarine under the surface level.
 
 #### Conversation: 
 * One enemy ship must be sunk
-* A maximum of two sonar pulses are allowed in one game
-* The area revealed does not show Captain's Quarters
+* These become the normal attack after unlocked
+* The space laser hits the surface square along with second level square
 
 #### Confirmation: 
 * The user just sunk one of the enemy's ships
-* The user uses the Sonar Pulse action
-* The user can now see any enemy ships within the area the pulse covers
+* The user now has the space laser as normal weapon which allows user to hit submarine
+* The user attacks an enemy square and hits the submarine in the second level
 
 
 
@@ -35,14 +36,16 @@
 ### Feature 3: Move fleet ### 
 
 #### Card: 
-* As a user, I want the ability to reveal the enemy ships in a specified area after destroying one of their ships, so that I can effectively sink the enemy vessels.
+* As a user, I want the ability to move my ships one square in any direction, so that I can change my ship formation on the board.
 
 #### Conversation: 
-* One enemy ship must be sunk
-* A maximum of two sonar pulses are allowed in one game
-* The area revealed does not show Captain's Quarters
+* Two enemy ships must be sunk
+* A maximum of two fleet movements are allowed in one game
+* Ships can't move off the board
+* Ships can't overlap one another
+* Doesn't tell enemy player (their hit spots don't change)
 
 #### Confirmation: 
-* The user just sunk one of the enemy's ships
-* The user uses the Sonar Pulse action
-* The user can now see any enemy ships within the area the pulse covers
+* The user just sunk the second enemy ship
+* The user calls Move Fleet command to the north/up
+* All the user ship move one spot north/up if applicable
