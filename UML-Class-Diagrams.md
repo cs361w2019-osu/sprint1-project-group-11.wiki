@@ -11,3 +11,4 @@
 
 -----------------------------
 # Sequence diagram (After) - Daisy Truong
+https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/truondai_uml_diagram.JPG
