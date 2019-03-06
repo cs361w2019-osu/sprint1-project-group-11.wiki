@@ -1,5 +1,5 @@
 # Class diagram (Before) - Navdeep Kaur
-
+![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/IMG_0256.jpg)
 
 -----------------------------
 # Class diagram (After) - Darius Moseley
