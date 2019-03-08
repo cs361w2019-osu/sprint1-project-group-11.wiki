@@ -3,7 +3,7 @@
 
 -----------------------------
 # Class diagram (After) - Darius Moseley
-
+![](https://github.com/cs361w2019-osu/sprint1-project-group-11/blob/master/src/main/images/IMG_0762.JPG)
 
 -----------------------------
 # State diagram (After) - Aaron Leenknecht
